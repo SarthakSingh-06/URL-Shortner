@@ -1,0 +1,17 @@
+services:
+
+  postgres:
+    image: postgres:17.4
+    ports:
+      - 5432:5432
+
+    environment:
+      POSTGRES_DB: url_db
+      POSTGRES_USER: sarthak
+      POSTGRES_PASSWORD: admin
+
+    volumes:
+      - url_db_data:/var/lib/postgresql/data
+
+volumes:
+  url_db_data:
